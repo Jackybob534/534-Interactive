@@ -1,0 +1,262 @@
+/*
+$$$$$$$\   $$$$$$\  $$\   $$\ 
+$$  ____| $$ ___$$\ $$ |  $$ |
+$$ |      \_/   $$ |$$ |  $$ |
+$$$$$$$\    $$$$$ / $$$$$$$$ |
+\_____$$\   \___$$\ \_____$$ |
+$$\   $$ |$$\   $$ |      $$ |
+\$$$$$$  |\$$$$$$  |      $$ |
+ \______/  \______/       \__|                         
+
+© 2025 534 Interactive
+
+Notice: All information contained herein is, and remains,
+the property of 534 Interactive. The intellectual and technical concepts
+contained herein are proprietary to 534 Interactive and are protected by
+all applicable intellectual property laws, including trade secret
+and copyright laws.
+Unauthorised dissemination, distribution, or reproduction of this
+material is strictly prohibited unless prior written permission
+is obtained from 534 Interactive.
+*/
+/* === General Reset & Typography === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #0f0f0f;
+  color: #e6e6e6;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* === Header === */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #111, #1f1f1f);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.7);
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #f39c12;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+header p {
+  font-size: 1.3rem;
+  color: #ccc;
+  font-weight: 400;
+}
+
+/* === Navigation === */
+nav {
+  display: flex;
+  justify-content: center;
+  background: #1a1a1a;
+  padding: 15px 0;
+  gap: 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: #eee;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+nav a:hover, nav a.active {
+  color: #fff;
+  background: #f39c12;
+  box-shadow: 0 0 15px rgba(243, 156, 18, 0.4);
+}
+
+/* === Main Content === */
+main {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+/* === Card Layout === */
+section.card {
+  background: #1e1e1e;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  margin-bottom: 50px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+section.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(243, 156, 18, 0.4);
+}
+
+.card h2 {
+  color: #f39c12;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+/* === Lists === */
+ul {
+  margin-left: 25px;
+}
+
+ul li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+/* === Game Cards === */
+.game-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.game-card {
+  background: #222;
+  width: 300px;
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+  transition: all 0.4s;
+}
+
+.game-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.game-card h3 {
+  color: #f39c12;
+  margin: 10px 0;
+  font-size: 1.3rem;
+}
+
+.game-card p {
+  font-size: 0.95rem;
+  line-height: 1.5em;
+  color: #ccc;
+}
+
+.game-card a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: linear-gradient(45deg,#e67e22,#f39c12);
+  border-radius: 50px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.game-card a:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(243,156,18,0.6);
+}
+
+/* === Team Cards === */
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.team-member {
+  background: #2a2a2a;
+  border: 3px solid #f39c12;
+  padding: 30px;
+  border-radius: 20px;
+  width: 300px;
+  text-align: center;
+  color: #fff;
+  transition: transform 0.4s, box-shadow 0.4s, border-color 0.4s;
+}
+
+.team-member:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(243,156,18,0.6);
+  border-color: #ffa733;
+}
+
+.team-member ul {
+  text-align: left;
+  margin-top: 10px;
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #111;
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-top: 50px;
+  border-top: 2px solid #f39c12;
+}
+
+/* === Scroll Animations === */
+.slide-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.slide-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* === Responsive Design === */
+@media (max-width: 900px) {
+  .game-container, .team-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .game-card, .team-member {
+    width: 90%;
+  }
+}
+
+@media (max-width: 500px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+  header p {
+    font-size: 1rem;
+  }
+}
+
+/* === Global Links === */
+a {
+  color: #f39c12;        /* bright orange */
+  font-weight: bold;      /* bold text */
+  text-decoration: none;  /* remove underline */
+  transition: color 0.3s, transform 0.3s;
+}
+
+a:hover {
+  color: #ffa733;        /* brighter orange on hover */
+  text-decoration: underline; /* optional underline on hover */
+  transform: scale(1.05);     /* subtle hover pop */
+}
