@@ -1,0 +1,97 @@
+<!--
+$$$$$$$\   $$$$$$\  $$\   $$\ 
+$$  ____| $$ ___$$\ $$ |  $$ |
+$$ |      \_/   $$ |$$ |  $$ |
+$$$$$$$\    $$$$$ / $$$$$$$$ |
+\_____$$\   \___$$\ \_____$$ |
+$$\   $$ |$$\   $$ |      $$ |
+\$$$$$$  |\$$$$$$  |      $$ |
+ \______/  \______/       \__|                         
+
+© 2025 534 Interactive
+
+Notice: All information contained herein is, and remains,
+the property of 534 Interactive. The intellectual and technical concepts
+contained herein are proprietary to 534 Interactive and are protected by
+all applicable intellectual property laws, including trade secret
+and copyright laws.
+Unauthorised dissemination, distribution, or reproduction of this
+material is strictly prohibited unless prior written permission
+is obtained from 534 Interactive.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>534 Interactive - Contact</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="animate.min.css">
+</head>
+<body>
+
+<header>
+  <h1>534 Interactive</h1>
+  <p>Get In Touch</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="games.html">Games</a>
+  <a href="team.html">Team</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+
+<section class="card slide-up">
+  <h2>Contact / Community</h2>
+  <p>If you’d like to give feedback, collaborate, or stay updated on SAR and future games, you can:</p>
+  <ul>
+    <li>Discord: <a href="https://discord.gg/ccpUGedpxY" target="_blank">534 Interactive</a></li>
+    <li>Roblox Group: <a href="https://www.roblox.com/groups/YOURGROUPID" target="_blank">534 Interactive</a></li>
+  </ul>
+</section>
+
+<section class="card slide-up">
+  <h2>Community Guidelines</h2>
+  <ul>
+    <li>Respect other players in SAR</li>
+    <li>Report bugs or issues responsibly</li>
+    <li>Provide constructive feedback for improvements</li>
+    <li>Engage positively in community events</li>
+  </ul>
+</section>
+
+<section class="card slide-up">
+  <h2>Upcoming Community Events</h2>
+  <ul>
+    <li>Beta testing sessions for SAR updates</li>
+    <li>Mission challenges and contests</li>
+    <li>Community Q&A streams</li>
+    <li>Feature suggestions and polls</li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 534 Interactive | Created by Jackybob534</p>
+</footer>
+
+<script>
+const slideElements = document.querySelectorAll('.slide-up');
+function scrollAnimate() {
+  const triggerBottom = window.innerHeight * 0.85;
+  slideElements.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if(top < triggerBottom){
+      el.classList.add('show');
+    }
+  });
+}
+window.addEventListener('scroll', scrollAnimate);
+window.addEventListener('load', scrollAnimate);
+</script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!--
+$$$$$$$\   $$$$$$\  $$\   $$\ 
+$$  ____| $$ ___$$\ $$ |  $$ |
+$$ |      \_/   $$ |$$ |  $$ |
+$$$$$$$\    $$$$$ / $$$$$$$$ |
+\_____$$\   \___$$\ \_____$$ |
+$$\   $$ |$$\   $$ |      $$ |
+\$$$$$$  |\$$$$$$  |      $$ |
+ \______/  \______/       \__|                         
+
+© 2025 534 Interactive
+
+Notice: All information contained herein is, and remains,
+the property of 534 Interactive. The intellectual and technical concepts
+contained herein are proprietary to 534 Interactive and are protected by
+all applicable intellectual property laws, including trade secret
+and copyright laws.
+Unauthorised dissemination, distribution, or reproduction of this
+material is strictly prohibited unless prior written permission
+is obtained from 534 Interactive.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>534 Interactive - Home</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="animate.min.css">
+</head>
+<body>
+
+<header>
+  <div class="hero">
+    <h1>534 Interactive</h1>
+    <p>Crafting Tactical Roblox Experiences</p>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="games.html">Games</a>
+  <a href="team.html">Team</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+
+<section class="card slide-up">
+  <h2>Welcome</h2>
+  <p>Hello! I’m Jackybob534, the solo developer behind 534 Interactive. My mission is to create realistic tactical experiences for Roblox players.</p>
+  <p>This website showcases our current project, SAR, and the vision of 534 Interactive.</p>
+</section>
+
+<section class="card slide-up">
+  <h2>Our Vision</h2>
+  <ul>
+    <li>Deliver immersive tactical gameplay</li>
+    <li>Create cooperative multiplayer experiences</li>
+    <li>Build a growing Roblox community</li>
+    <li>Focus on realism and attention to detail</li>
+    <li>Continually expand SAR and future projects</li>
+  </ul>
+</section>
+
+<section class="card slide-up">
+  <h2>Development Philosophy</h2>
+  <p>I handle all programming and ensuring high-quality control. Key focus areas include:</p>
+  <ul>
+    <li>Optimized performance for Roblox players</li>
+    <li>Responsive gameplay mechanics</li>
+    <li>Immersive environments and mission variety</li>
+    <li>Regular updates based on player feedback</li>
+  </ul>
+</section>
+
+<section class="card slide-up">
+  <h2>Get Involved</h2>
+  <p>Stay updated on SAR progress or reach out for collaboration opportunities:</p>
+  <ul>
+    <li>Email: jackybob534@example.com</li>
+    <li>Roblox Group: <a href="https://www.roblox.com/groups/YOURGROUPID" target="_blank">534 Interactive</a></li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 534 Interactive | Created by Jackybob534</p>
+</footer>
+
+<script>
+const slideElements = document.querySelectorAll('.slide-up');
+function scrollAnimate() {
+  const triggerBottom = window.innerHeight * 0.85;
+  slideElements.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if(top < triggerBottom){
+      el.classList.add('show');
+    }
+  });
+}
+window.addEventListener('scroll', scrollAnimate);
+window.addEventListener('load', scrollAnimate);
+</script>
+</body>
+</html>

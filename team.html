@@ -1,0 +1,131 @@
+<!--
+$$$$$$$\   $$$$$$\  $$\   $$\ 
+$$  ____| $$ ___$$\ $$ |  $$ |
+$$ |      \_/   $$ |$$ |  $$ |
+$$$$$$$\    $$$$$ / $$$$$$$$ |
+\_____$$\   \___$$\ \_____$$ |
+$$\   $$ |$$\   $$ |      $$ |
+\$$$$$$  |\$$$$$$  |      $$ |
+ \______/  \______/       \__|                         
+
+© 2025 534 Interactive
+
+Notice: All information contained herein is, and remains,
+the property of 534 Interactive. The intellectual and technical concepts
+contained herein are proprietary to 534 Interactive and are protected by
+all applicable intellectual property laws, including trade secret
+and copyright laws.
+Unauthorised dissemination, distribution, or reproduction of this
+material is strictly prohibited unless prior written permission
+is obtained from 534 Interactive.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>534 Interactive - Team</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="animate.min.css">
+<style>
+.team-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.team-member {
+  background: #2a2a2a;             /* grey inside */
+  border: 3px solid #f39c12;       /* orange stroke */
+  padding: 30px;
+  border-radius: 20px;
+  width: 300px;
+  text-align: center;
+  color: #fff;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.team-member:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(243, 156, 18, 0.6); /* glowing effect */
+  border-color: #ffa733; /* brighter orange on hover */
+}
+
+.team-member ul {
+  text-align: left;
+  margin-top: 10px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>534 Interactive</h1>
+  <p>Meet the Developer</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="games.html">Games</a>
+  <a href="team.html">Team</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+
+<section class="card slide-up">
+  <h2>About Me</h2>
+  <p>Hi! I’m Jackybob534, the sole developer behind 534 Interactive and SAR. I handle programming, and gameplay scripting.</p>
+</section>
+
+<section class="card slide-up">
+  <h2>My Skills</h2>
+  <div class="team-container slide-up">
+    <div class="team-member slide-up">
+      <h3>Jackybob534</h3>
+      <ul>
+        <li>Lua Scripting</li>
+        <li>Gameplay Mechanics</li>
+        <li>Gameplay Optimization</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="card slide-up">
+  <h2>Vision</h2>
+  <p>I aim to grow 534 Interactive into a community-driven group. SAR is just the start — future projects will continue the tactical, immersive theme.</p>
+</section>
+
+<section class="card slide-up">
+  <h2>Community Involvement</h2>
+  <ul>
+    <li>Collect feedback from players</li>
+    <li>Engage in beta testing</li>
+    <li>Feature player ideas in game updates</li>
+    <li>Encourage community events and challenges</li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 534 Interactive | Created by Jackybob534</p>
+</footer>
+
+<script>
+const slideElements = document.querySelectorAll('.slide-up');
+function scrollAnimate() {
+  const triggerBottom = window.innerHeight * 0.85;
+  slideElements.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if(top < triggerBottom){
+      el.classList.add('show');
+    }
+  });
+}
+window.addEventListener('scroll', scrollAnimate);
+window.addEventListener('load', scrollAnimate);
+</script>
+</body>
+</html>
